@@ -1,12 +1,19 @@
 export const participants = [
-  "Daniel",
-  "Maria",
-  "Jonathan",
-  "Sophie",
-  "David",
-  "Angela",
-  "Michael",
-  "Rachel",
+  "Kel. Bp Endy",
+  "Kel. Bp Avey",
+  "Kep. Bp Yohanes",
+  "Kel. Opa Didi",
+  "Kel. Bp Yopie",
+  "Kel. Bp Lintong",
+  "Kel. Bp Wiwid",
+  "Kel. Bp Riky",
+  "Kel. Opa Temmy",
+  "Kel. Bp Maruli",
+  "Kel. Ibu Merry",
+  "Kel. Bp Subi",
+  "Kel. Bp. Semmy",
+  "Kel. Opa Wibowo",
+  "Kel. Oma Lili",
 ];
 
 export const prizes = [
