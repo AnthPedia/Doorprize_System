@@ -16,6 +16,9 @@ export const participants = [
   "Kel. Oma Lili",
   "Kel. Bp. Munthe",
   "Kel. Oma Rahel",
+  "Bp. Anton",
+  "Bp. Harsono",
+  "Kel. Bp Nugroho",
 ];
 
 export const prizes = [
